@@ -1,0 +1,4 @@
+interface:
+  display_name: "Share Capsule Builder"
+  short_description: "Prepare public Monad capsules"
+  default_prompt: "Use $monadvault-share-capsule-builder to prepare this Monad for safe public sharing."

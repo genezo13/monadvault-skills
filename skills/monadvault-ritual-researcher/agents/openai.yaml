@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ritual Researcher"
+  short_description: "Synthesize symbols and field notes"
+  default_prompt: "Use $monadvault-ritual-researcher to synthesize these notes into a grounded practice map."

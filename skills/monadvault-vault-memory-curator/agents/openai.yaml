@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vault Memory Curator"
+  short_description: "Shape notes into Vault memory"
+  default_prompt: "Use $monadvault-vault-memory-curator to turn these notes into governed Vault memory entries."

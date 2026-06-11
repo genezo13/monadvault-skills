@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monad Founder"
+  short_description: "Design governed Monad identity"
+  default_prompt: "Use $monadvault-found-monad to help me create a governed Monad."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cost Route Planner"
+  short_description: "Plan model routes and budgets"
+  default_prompt: "Use $monadvault-cost-route-planner to choose a model route and cost guardrails for this task."

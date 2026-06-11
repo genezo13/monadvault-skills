@@ -1,0 +1,4 @@
+interface:
+  display_name: "Privacy Sentinel"
+  short_description: "Review boundaries and leakage"
+  default_prompt: "Use $monadvault-privacy-sentinel to review this for privacy leakage and boundary risk."

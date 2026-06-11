@@ -1,0 +1,4 @@
+interface:
+  display_name: "Council Convenor"
+  short_description: "Design multi-perspective councils"
+  default_prompt: "Use $monadvault-council-convenor to design a council run for this decision."
