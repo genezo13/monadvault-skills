@@ -12,6 +12,19 @@ Trigger-rich description:
 
 - 
 
+## Trigger Examples
+
+Natural requests that should invoke this skill:
+
+1.
+2.
+3.
+
+Requests that should not invoke this skill:
+
+1.
+2.
+
 ## Non-Goals
 
 - 
@@ -53,9 +66,21 @@ Template-only or hosted invocation:
 - Billing:
 - Moderation:
 
+## Collision Review
+
+- Adjacent skills:
+- Routing rule:
+- Overlapping keywords:
+- Distinguishing user intent:
+
 ## Test Prompts
 
 1. 
 2. 
 3. 
 
+## Validation Result
+
+- Structural validator:
+- Package discovery:
+- Forward-test notes:

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Capability Packager"
-  short_description: "Convert workflows into skills"
-  default_prompt: "Use $monadvault-capability-packager to turn this workflow into a MonadVault-compatible skill."
+  display_name: "MonadVault: Capability Packager"
+  short_description: "Package reusable Steward workflows"
+  default_prompt: "Use $monadvault-capability-packager to convert this repeated workflow into a focused, discoverable Skill specification."

@@ -1,6 +1,6 @@
 ---
 name: monadvault-privacy-sentinel
-description: "Review MonadVault material for privacy leakage, boundary risk, memory-scope mistakes, publication exposure, unsafe capability scopes, and unclear consent. Use when reviewing Monad settings, Vault Memory candidates, Share Capsules, public copy, capability scopes, prompts, exports, or any material before it is stored, shared, or routed to a provider."
+description: "Audit MonadVault material for privacy leakage, unsafe sharing, missing consent, excessive access, memory-scope mistakes, provider exposure, and publication risk. Use when a Steward asks whether something is safe to store, remember, send, export, disclose, or publish; requests redaction or a privacy review; or reviews Monad settings, Vault Memory, Share Capsules, public copy, prompts, capability permissions, third-party data, credentials, or sensitive personal information."
 ---
 
 # MonadVault Privacy Sentinel
@@ -10,6 +10,12 @@ description: "Review MonadVault material for privacy leakage, boundary risk, mem
 Use this skill as a privacy and sovereignty review pass. It identifies leakage, missing consent, scope creep, publication risk, provider exposure, and misleading claims.
 
 This is not legal advice. For legal compliance decisions, recommend qualified review.
+
+## Routing
+
+- Use this skill to audit and classify risk, then recommend required changes.
+- Use `monadvault-share-capsule-builder` to draft the public artifact after privacy blockers are resolved.
+- Use `monadvault-vault-memory-curator` to turn approved source material into scoped memory candidates.
 
 ## Review Workflow
 

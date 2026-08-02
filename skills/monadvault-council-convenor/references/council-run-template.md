@@ -13,6 +13,8 @@ Why this needs multiple independent views:
 
 ## Independent Prompts
 
+Do not reveal another member's answer before independent responses are complete.
+
 ### Member 1
 
 ### Member 2
@@ -34,6 +36,13 @@ Why this needs multiple independent views:
 - Max output:
 - Stop condition:
 
+## Failure Handling
+
+- Missing member response:
+- Conflicting evidence:
+- Low-confidence synthesis:
+- Condition requiring Steward escalation:
+
 ## Privacy Guardrails
 
 - Shared context:
@@ -43,4 +52,3 @@ Why this needs multiple independent views:
 ## Chair Prompt
 
 Synthesize the independent responses. Preserve strong dissent, name uncertainty, recommend a next action, and identify what requires Steward confirmation.
-

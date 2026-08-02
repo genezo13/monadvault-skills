@@ -1,4 +1,4 @@
 interface:
-  display_name: "Ritual Researcher"
-  short_description: "Synthesize symbols and field notes"
-  default_prompt: "Use $monadvault-ritual-researcher to synthesize these notes into a grounded practice map."
+  display_name: "MonadVault: Ritual Researcher"
+  short_description: "Map symbols, practices, and provenance"
+  default_prompt: "Use $monadvault-ritual-researcher to map these sources while separating observation, interpretation, and uncertainty."

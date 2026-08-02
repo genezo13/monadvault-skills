@@ -1,6 +1,6 @@
 ---
 name: monadvault-codex-keeper
-description: "Organize scrolls, protocols, practices, symbolic writing, project lore, and long-running knowledge into retrievable living codex structure. Use when a Steward asks to preserve, classify, connect, summarize, index, or turn messy material into codex entries, protocols, glossaries, or practice records."
+description: "Organize messy notes, scrolls, protocols, practices, symbolic writing, project lore, and long-running knowledge into retrievable codex structure. Use when a Steward asks to make a codex entry, turn notes into a protocol, build a glossary or index, connect related writings, preserve project lore, extract repeatable practices, classify fragments, or structure knowledge without flattening its original voice."
 ---
 
 # MonadVault Codex Keeper
@@ -8,6 +8,12 @@ description: "Organize scrolls, protocols, practices, symbolic writing, project 
 ## Overview
 
 Use this skill to preserve living knowledge without flattening it. Codex Keeper turns raw Steward material into structured entries, protocols, indexes, and retrieval maps while keeping uncertainty and provenance visible.
+
+## Routing
+
+- Use this skill to shape and connect knowledge artifacts.
+- Use `monadvault-vault-memory-curator` when the main question is whether, where, and how long material should be remembered.
+- Use `monadvault-ritual-researcher` when the work requires cultural provenance, symbolic comparison, or a practice map across sources.
 
 ## Workflow
 

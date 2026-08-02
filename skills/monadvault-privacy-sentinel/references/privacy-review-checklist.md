@@ -36,6 +36,14 @@ Where can this material go?
 - export package
 - admin/moderation queue
 
+## Processing Reality
+
+- Is persistent storage encrypted?
+- Will selected context still be visible to an inference provider?
+- Is the provider and purpose disclosed to the Steward?
+- Is the minimum necessary context being sent?
+- Is retention by the provider understood?
+
 ## Findings
 
 | Severity | Meaning |
@@ -53,4 +61,4 @@ Where can this material go?
 - Safer rewrite:
 - Consent questions:
 - Residual risk:
-
+- Re-review trigger:

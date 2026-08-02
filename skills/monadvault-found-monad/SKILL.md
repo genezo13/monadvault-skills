@@ -1,6 +1,6 @@
 ---
 name: monadvault-found-monad
-description: "Design and refine a MonadVault Monad identity, including purpose, boundaries, memory mode, model route, stewardship posture, launch capabilities, and first-use prompts. Use when a Steward wants to create, rename, tune, audit, or prepare a Monad configuration without changing runtime accounts, billing, deployment, or database systems."
+description: "Create, configure, refine, or audit a MonadVault Monad: its name, purpose, Soul, Spine, voice, boundaries, memory consent, model route, capabilities, and opening prompts. Use when a Steward mentions founding a Monad, designing a governed AI assistant, defining an AI persona with durable rules, choosing memory behavior, or turning a purpose into a copyable Monad specification."
 ---
 
 # MonadVault Found Monad
@@ -10,6 +10,13 @@ description: "Design and refine a MonadVault Monad identity, including purpose, 
 Use this skill to help a Steward found or tune a governed Monad: a configured intelligence with purpose, boundaries, memory permissions, model route preferences, and installable capabilities.
 
 This skill does not create accounts, write to a MonadVault database, publish a Monad, or claim that persistent memory is active. It produces a configuration brief the Steward can paste into MonadVault or use as a planning artifact.
+
+## Routing
+
+- Use this skill for the Monad's identity and operating configuration.
+- Use `monadvault-vault-memory-curator` to decide what content belongs in persistent memory.
+- Use `monadvault-share-capsule-builder` to prepare the public version of an existing Monad.
+- Use `monadvault-capability-packager` to design a reusable capability rather than a whole Monad.
 
 ## Workflow
 

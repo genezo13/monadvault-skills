@@ -4,7 +4,8 @@
 
 ## Sources Reviewed
 
-- 
+| Source | Type | Provenance | Reliability | Limits |
+| --- | --- | --- | --- | --- |
 
 ## Observations
 
@@ -34,6 +35,11 @@ What may be inferred, with confidence:
 
 Compare only with enough context:
 
+- Shared pattern:
+- Material difference:
+- Evidence strength:
+- Risk of false equivalence:
+
 ## Uncertainties
 
 - 
@@ -45,4 +51,3 @@ Compare only with enough context:
 ## Next Research Questions
 
 - 
-

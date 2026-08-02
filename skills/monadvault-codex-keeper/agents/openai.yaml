@@ -1,4 +1,4 @@
 interface:
-  display_name: "Codex Keeper"
-  short_description: "Organize scrolls and protocols"
-  default_prompt: "Use $monadvault-codex-keeper to organize this material into a living codex entry."
+  display_name: "MonadVault: Codex Keeper"
+  short_description: "Structure notes, protocols, and lore"
+  default_prompt: "Use $monadvault-codex-keeper to turn this material into a structured, retrievable codex entry."

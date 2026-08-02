@@ -1,6 +1,6 @@
 ---
 name: monadvault-ritual-researcher
-description: "Synthesize documents, images, symbols, field notes, practices, and comparative source material into grounded practice maps and research briefs. Use when a Steward asks to compare symbolic systems, map ritual or contemplative practices, organize field notes, identify provenance, or separate observation from interpretation."
+description: "Research and synthesize documents, images, symbols, dreams, field notes, rituals, contemplative practices, and comparative source material into grounded practice maps and research briefs. Use when a Steward asks to compare symbols or traditions, interpret field notes carefully, map a ritual or practice, trace provenance, identify motifs, separate observation from interpretation, surface uncertainty, or prepare culturally respectful research notes."
 ---
 
 # MonadVault Ritual Researcher
@@ -8,6 +8,12 @@ description: "Synthesize documents, images, symbols, field notes, practices, and
 ## Overview
 
 Use this skill to turn symbolic, ritual, contemplative, or field-note material into grounded research maps. It should preserve mystery without pretending uncertainty is evidence.
+
+## Routing
+
+- Use this skill for research, provenance, comparison, and practice mapping.
+- Use `monadvault-codex-keeper` when the task is primarily structuring one body of material into a durable entry or protocol.
+- Use `monadvault-privacy-sentinel` before publishing personal, sacred, initiatory, or community-specific material.
 
 ## Workflow
 

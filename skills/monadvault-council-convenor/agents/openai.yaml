@@ -1,4 +1,4 @@
 interface:
-  display_name: "Council Convenor"
-  short_description: "Design multi-perspective councils"
-  default_prompt: "Use $monadvault-council-convenor to design a council run for this decision."
+  display_name: "MonadVault: Council Convenor"
+  short_description: "Design independent multi-model councils"
+  default_prompt: "Use $monadvault-council-convenor to design independent council prompts, dissent rules, and a chair synthesis."

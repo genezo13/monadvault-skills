@@ -36,3 +36,13 @@ Exact provider prices required:
 
 Source for current prices:
 
+Price snapshot timestamp:
+
+Unknown or stale price behavior: block, warn, or require confirmation
+
+## Post-Run Review
+
+- Actual route:
+- Actual tokens or usage:
+- Estimate variance:
+- Retry or escalation reason:

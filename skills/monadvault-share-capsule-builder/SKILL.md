@@ -1,6 +1,6 @@
 ---
 name: monadvault-share-capsule-builder
-description: "Prepare safe public, unlisted, or paid Share Capsules for MonadVault Monads. Use when a Steward wants to publish or preview a Monad description, public instructions, engagement terms, capability list, sample prompts, memory disclosures, pricing posture, or directory listing without leaking private Vault Memory."
+description: "Draft, revise, or review a public, unlisted, invite-only, or paid MonadVault Share Capsule. Use when a Steward asks to share or publish a Monad, write a Monad Directory listing, prepare public instructions, define visitor boundaries or engagement terms, disclose memory behavior, list visible capabilities, create sample prompts, describe access or pricing, or separate a public Monad surface from private Vault Memory."
 ---
 
 # MonadVault Share Capsule Builder
@@ -8,6 +8,12 @@ description: "Prepare safe public, unlisted, or paid Share Capsules for MonadVau
 ## Overview
 
 Use this skill to prepare the public version of a Monad. A Share Capsule is not the private Monad; it is a curated public package of description, instructions, terms, and explicitly declassified material.
+
+## Routing
+
+- Use this skill to draft the public artifact and visitor-facing terms.
+- Use `monadvault-privacy-sentinel` for the final leakage, consent, and provider-exposure audit.
+- Use `monadvault-found-monad` when the private Monad's identity or boundaries are not yet defined.
 
 ## Workflow
 

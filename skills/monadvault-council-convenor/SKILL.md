@@ -1,6 +1,6 @@
 ---
 name: monadvault-council-convenor
-description: "Design MonadVault council runs across multiple models, roles, or engaged Monads. Use when a Steward wants independent perspectives, decision review, risk analysis, synthesis, dissent, model-member prompts, council membership, budget guardrails, or a final chair summary."
+description: "Design and synthesize MonadVault councils across multiple models, expert roles, or engaged Monads. Use when a Steward asks for a council, panel, debate, independent second opinions, devil's-advocate review, multiple perspectives on a decision, member roles and prompts, preserved dissent, a synthesis rubric, a chair summary, or privacy and budget guardrails for a multi-participant run."
 ---
 
 # MonadVault Council Convenor
@@ -8,6 +8,12 @@ description: "Design MonadVault council runs across multiple models, roles, or e
 ## Overview
 
 Use this skill to design a Council run before spending tokens or invoking external participants. The goal is independent perspective, not a louder single answer.
+
+## Routing
+
+- Use this skill for council membership, independent prompts, dissent, and synthesis design.
+- Use `monadvault-cost-route-planner` when the main question is whether a council is affordable or necessary.
+- Use `monadvault-privacy-sentinel` when member context may expose sensitive information.
 
 ## Workflow
 

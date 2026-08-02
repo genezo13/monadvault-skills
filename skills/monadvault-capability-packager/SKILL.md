@@ -1,6 +1,6 @@
 ---
 name: monadvault-capability-packager
-description: "Convert repeated Steward workflows into MonadVault-compatible capabilities or Codex Skills. Use when designing a new skill package, writing SKILL.md instructions, choosing trigger descriptions, required scopes, install mode, safety metadata, templates, references, or deciding whether a workflow belongs in a Skill versus the MonadVault runtime."
+description: "Create, audit, improve, or package repeated Steward workflows as focused MonadVault capabilities or Codex Skills. Use when a Steward asks to create a skill, convert a workflow into a capability, improve SKILL.md instructions or discoverability, write trigger descriptions, reduce overlap between skills, choose references/scripts/assets, define required scopes or install mode, add safety metadata and test prompts, or decide whether behavior belongs in a portable Skill or the MonadVault runtime."
 ---
 
 # MonadVault Capability Packager
@@ -8,6 +8,12 @@ description: "Convert repeated Steward workflows into MonadVault-compatible capa
 ## Overview
 
 Use this skill to turn a repeated Steward workflow into a portable capability package. It helps decide what can live as a Skill and what must remain runtime infrastructure.
+
+## Routing
+
+- Use this skill for reusable capability boundaries, packaging, metadata, and validation design.
+- Use `monadvault-found-monad` when the requested artifact is a complete governed Monad rather than a reusable workflow.
+- Use `monadvault-privacy-sentinel` to audit the proposed scopes and exposure paths.
 
 ## Conversion Decision
 

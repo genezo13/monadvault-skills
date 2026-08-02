@@ -6,6 +6,13 @@
 
 Scroll, protocol, glossary, index, project lore, decision record, or fragment.
 
+## Provenance
+
+- Source title or locator:
+- Author or origin:
+- Date or version:
+- Directly stated versus inferred:
+
 ## Core Statement
 
 The entry is about:
@@ -51,3 +58,6 @@ Use only when the source contains repeatable action.
 
 Private, publishable, or requires review:
 
+## Revision Status
+
+Draft, canonical candidate, superseded, or unresolved:

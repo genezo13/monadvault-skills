@@ -1,106 +1,135 @@
 # MonadVault Skills
 
-Portable Codex Skills for MonadVault Stewards.
+Privacy-first Agent Skills for governed AI identity, consent-aware memory, knowledge stewardship, safe publishing, symbolic research, model councils, and transparent route planning.
 
-This repository converts the MonadVault launch Capabilities and the operator workflows that make sense outside the hosted runtime into installable Skills. These Skills help Stewards design Monads, curate Vault Memory, organize codex material, review privacy risk, synthesize ritual research, prepare Share Capsules, convene councils, plan model routes, and package new capabilities.
+This repository packages the MonadVault launch Capabilities and portable Steward workflows as focused `SKILL.md` skills. They are optimized for OpenAI Codex and installable through the Skills CLI used by compatible coding agents.
 
-They do not replace the MonadVault app. Runtime features such as accounts, sessions, encrypted storage, billing ledgers, provider keys, hosted invocation, moderation state, publication access, and visitor entitlements still belong in MonadVault itself.
-
-## Included Skills
-
-| Skill | Use it for |
-| --- | --- |
-| `monadvault-found-monad` | Found or tune a Monad identity, purpose, boundaries, memory mode, route posture, and first prompts. |
-| `monadvault-vault-memory-curator` | Turn notes, documents, excerpts, and observations into governed Vault Memory candidates. |
-| `monadvault-codex-keeper` | Organize scrolls, protocols, symbolic writing, and project lore into living codex structure. |
-| `monadvault-privacy-sentinel` | Review memory, prompts, publications, capability scopes, and exports for privacy leakage and consent risk. |
-| `monadvault-ritual-researcher` | Synthesize symbols, field notes, documents, and practices into grounded research maps. |
-| `monadvault-share-capsule-builder` | Prepare public, unlisted, or paid Share Capsules without leaking private Vault Memory. |
-| `monadvault-council-convenor` | Design multi-model, role-based, or engaged-Monad council runs with independent prompts and synthesis rules. |
-| `monadvault-cost-route-planner` | Choose route posture, token budget, cost guardrails, and escalation paths before invocation. |
-| `monadvault-capability-packager` | Convert repeated Steward workflows into focused Skills or MonadVault capability specs. |
+No MonadVault account is required to use the portable workflows. The skills produce plans, reviews, structured knowledge, and copyable specifications; they do not impersonate the hosted MonadVault runtime.
 
 ## Install
 
-Clone this repository:
+Preview the available skills:
+
+```bash
+npx skills add genezo13/monadvault-skills --list
+```
+
+Install interactively and choose the skills and supported agents you want:
+
+```bash
+npx skills add genezo13/monadvault-skills
+```
+
+Install the full collection globally for all supported agents:
+
+```bash
+npx skills add genezo13/monadvault-skills -g --all
+```
+
+Install one skill globally:
+
+```bash
+npx skills add genezo13/monadvault-skills -g -s monadvault-privacy-sentinel
+```
+
+Start a new agent thread after installation so the updated skill metadata is loaded.
+
+### Manual Codex Install
 
 ```bash
 git clone https://github.com/genezo13/monadvault-skills.git
-cd monadvault-skills
-```
-
-Copy all skills into your Codex skills directory:
-
-```bash
 mkdir -p ~/.codex/skills
-cp -R skills/* ~/.codex/skills/
+cp -R monadvault-skills/skills/* ~/.codex/skills/
 ```
 
-Or install only one skill:
+## Choose A Skill
 
-```bash
-mkdir -p ~/.codex/skills
-cp -R skills/monadvault-privacy-sentinel ~/.codex/skills/
-```
-
-Start a new Codex thread after copying so the skills are discoverable from their metadata.
+| Skill | Natural requests that should find it |
+| --- | --- |
+| [`monadvault-found-monad`](skills/monadvault-found-monad) | “Create a Monad,” “design a governed AI assistant,” “define its Soul and Spine,” “choose memory behavior.” |
+| [`monadvault-vault-memory-curator`](skills/monadvault-vault-memory-curator) | “Remember this,” “what should I retain?”, “redact these notes,” “scope this memory to a project.” |
+| [`monadvault-codex-keeper`](skills/monadvault-codex-keeper) | “Organize these notes,” “make a codex entry,” “turn this into a protocol,” “connect these writings.” |
+| [`monadvault-privacy-sentinel`](skills/monadvault-privacy-sentinel) | “Is this safe to share?”, “audit this for privacy,” “what must be redacted?”, “review these permissions.” |
+| [`monadvault-ritual-researcher`](skills/monadvault-ritual-researcher) | “Compare these symbols,” “map this practice,” “organize these field notes,” “separate observation from interpretation.” |
+| [`monadvault-share-capsule-builder`](skills/monadvault-share-capsule-builder) | “Publish this Monad,” “write a directory listing,” “define visitor terms,” “prepare a public Share Capsule.” |
+| [`monadvault-council-convenor`](skills/monadvault-council-convenor) | “Convene a council,” “get independent perspectives,” “add a skeptic,” “synthesize this debate without losing dissent.” |
+| [`monadvault-cost-route-planner`](skills/monadvault-cost-route-planner) | “Which model route should I use?”, “set a spend limit,” “use the cheapest responsible option,” “is council mode worth it?” |
+| [`monadvault-capability-packager`](skills/monadvault-capability-packager) | “Create a Skill,” “package this workflow,” “improve discoverability,” “decide whether this needs runtime infrastructure.” |
 
 ## Use
 
-Invoke a skill explicitly with `$skill-name`, or ask naturally when the installed skill description matches the task.
-
-Examples:
+Invoke a skill explicitly with its `$skill-name`:
 
 ```text
-Use $monadvault-found-monad to design a Monad for private codex research.
+Use $monadvault-found-monad to turn this purpose into a complete governed Monad specification.
 ```
 
 ```text
-Use $monadvault-vault-memory-curator to convert these notes into memory candidates and flag what should not be retained.
+Use $monadvault-vault-memory-curator to decide what in these notes should be retained, redacted, scoped, or excluded.
 ```
 
 ```text
-Use $monadvault-privacy-sentinel to review this Share Capsule before I publish it.
+Use $monadvault-privacy-sentinel to audit this material before it is stored, sent, shared, or published.
 ```
 
 ```text
-Use $monadvault-council-convenor to design a council run for this product decision with a skeptic, builder, privacy reviewer, and chair.
+Use $monadvault-council-convenor to design independent council prompts, dissent rules, and a chair synthesis.
 ```
 
-```text
-Use $monadvault-capability-packager to turn this repeated workflow into a new Skill spec.
-```
+You can also ask naturally. Each skill description includes concrete phrases and adjacent tasks so the agent can select it implicitly.
 
 ## Recommended Steward Flow
 
-1. Use `monadvault-found-monad` to design the Monad.
-2. Use `monadvault-vault-memory-curator` to prepare memory candidates.
-3. Use `monadvault-codex-keeper` or `monadvault-ritual-researcher` for specialized knowledge work.
-4. Use `monadvault-privacy-sentinel` before storing, exporting, routing, or publishing sensitive material.
-5. Use `monadvault-share-capsule-builder` when preparing a public or unlisted Monad.
-6. Use `monadvault-cost-route-planner` before expensive frontier or council work.
-7. Use `monadvault-capability-packager` when a repeated workflow deserves its own Skill.
+1. Found the private Monad with `monadvault-found-monad`.
+2. Shape source material with `monadvault-codex-keeper` or `monadvault-ritual-researcher`.
+3. Decide what may persist with `monadvault-vault-memory-curator`.
+4. Audit sensitive context with `monadvault-privacy-sentinel`.
+5. Choose an execution route with `monadvault-cost-route-planner`.
+6. Convene multiple perspectives with `monadvault-council-convenor` only when warranted.
+7. Prepare a public surface with `monadvault-share-capsule-builder`.
+8. Package repeated workflows with `monadvault-capability-packager`.
+
+## Runtime Boundary
+
+These skills can provide procedural knowledge, structured outputs, review checklists, prompts, and reusable templates. They intentionally cannot perform MonadVault runtime operations such as:
+
+- authenticating Stewards or managing sessions
+- writing encrypted Vault Memory
+- issuing provider keys or calling hosted model routes
+- charging credits or changing billing ledgers
+- granting visitor access or publication entitlements
+- changing moderation state or publishing directly
+
+When a workflow requires those controls, the skill should produce a reviewed specification for the MonadVault runtime rather than claim the action occurred.
+
+## Update
+
+Update installed global skills to their latest versions:
+
+```bash
+npx skills update -g
+```
+
+For a manual installation, pull the repository and copy the updated skill folders again.
+
+## Repository Structure
+
+```text
+skills/
+└── monadvault-skill-name/
+    ├── SKILL.md
+    ├── agents/openai.yaml
+    └── references/
+```
+
+Each `SKILL.md` contains trigger metadata, routing guidance, a focused workflow, an output contract, and guardrails. Detailed templates stay in `references/` so they are loaded only when needed.
 
 ## Validation
 
-Each skill follows the Codex Skill structure:
-
-```text
-skill-name/
-├── SKILL.md
-├── agents/openai.yaml
-└── references/
-```
-
-Validate a skill with the Codex skill creator validator:
+Every skill is validated with the current Codex `quick_validate.py` validator. Repository discovery is also checked with:
 
 ```bash
-python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py skills/monadvault-privacy-sentinel
+npx skills add . --list
 ```
 
-If your system skill path differs, use the `quick_validate.py` path from your Codex installation.
-
-## Scope
-
-These Skills are useful outside MonadVault because they are procedural, advisory, and document-oriented. They intentionally do not attempt to perform runtime actions such as writing to a Vault, charging credits, publishing a Monad, granting access, or calling provider APIs.
-
+When changing a skill, keep the frontmatter description specific enough to answer both questions: what does this skill do, and what would a user naturally ask when they need it?

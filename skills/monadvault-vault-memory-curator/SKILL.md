@@ -1,6 +1,6 @@
 ---
 name: monadvault-vault-memory-curator
-description: "Curate raw notes, documents, chat excerpts, scrolls, observations, and project material into governed MonadVault Vault Memory candidates. Use when a Steward wants to decide what should be retained, summarized, tagged, scoped, redacted, excluded, exported, or deleted from persistent memory."
+description: "Curate notes, documents, chat excerpts, observations, decisions, and project material into governed MonadVault Vault Memory candidates. Use when a Steward says remember this, save this to memory, clean up my memory, decide what to retain, summarize for long-term recall, add retrieval tags, redact sensitive details, scope memory to a Monad or project, review retention, or identify what should be excluded or deleted."
 ---
 
 # MonadVault Vault Memory Curator
@@ -8,6 +8,12 @@ description: "Curate raw notes, documents, chat excerpts, scrolls, observations,
 ## Overview
 
 Use this skill to convert raw material into Vault Memory candidates with consent posture, scope, sensitivity, and retrieval value. The output is a memory proposal, not an automatic write to storage.
+
+## Routing
+
+- Use this skill for retention, consent, sensitivity, scope, and retrieval decisions.
+- Use `monadvault-codex-keeper` when the main task is organizing source material into a codex entry, protocol, glossary, or index.
+- Use `monadvault-privacy-sentinel` for a dedicated exposure or publication-risk audit.
 
 ## Workflow
 

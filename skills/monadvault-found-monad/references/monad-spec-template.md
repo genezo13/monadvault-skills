@@ -1,5 +1,12 @@
 # Monad Spec Template
 
+## Status
+
+- Version:
+- Prepared for:
+- Draft, Steward-approved, or ready for runtime entry:
+- Assumptions requiring confirmation:
+
 ## Name
 
 Proposed name:
@@ -57,3 +64,10 @@ Material that must not be retained:
 
 - 
 
+## Acceptance Check
+
+- Purpose is specific enough to guide behavior:
+- Boundaries are observable and testable:
+- Memory consent is explicit:
+- Provider exposure is understood:
+- Opening prompts exercise the intended behavior:

@@ -1,6 +1,6 @@
 ---
 name: monadvault-cost-route-planner
-description: "Plan MonadVault model routes, token budgets, cost guardrails, quota posture, and escalation paths for Steward tasks. Use when choosing between thrifty, balanced, frontier, or council routes; preparing a costly run; setting spend limits; explaining usage tradeoffs; or designing transparent estimates before invocation."
+description: "Choose a MonadVault model route and plan token budgets, spend limits, quota posture, retries, and escalation paths. Use when a Steward asks which model or route to use, wants the cheapest responsible option, compares thrifty versus balanced versus frontier versus council, estimates context or output size, prepares an expensive run, sets a cost cap, reduces provider exposure, or needs a transparent pre-invocation execution plan."
 ---
 
 # MonadVault Cost Route Planner
@@ -8,6 +8,12 @@ description: "Plan MonadVault model routes, token budgets, cost guardrails, quot
 ## Overview
 
 Use this skill to help a Steward pick the smallest route that can responsibly do the job. It creates cost-aware execution plans, not live billing records.
+
+## Routing
+
+- Use this skill for route selection, budget, token posture, retries, and escalation criteria.
+- Use `monadvault-council-convenor` after council mode is selected and member prompts or synthesis rules are needed.
+- Use `monadvault-privacy-sentinel` when route selection changes who can see sensitive context.
 
 ## Workflow
 

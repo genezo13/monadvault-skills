@@ -2,9 +2,11 @@
 
 ## Candidate
 
+- Decision: retain, summarize, redact, exclude, review, or delete
 - Title:
 - Source type:
 - Source date or context:
+- Source locator or provenance:
 - Proposed Monad or project scope:
 
 ## Memory Statement
@@ -42,3 +44,8 @@ Remove or generalize:
 - Confirmation needed:
 - Provider exposure allowed:
 
+## Retrieval Check
+
+- Likely future query:
+- Distinct from existing memory:
+- Confidence in summary:

@@ -32,6 +32,11 @@ What visitors should know about memory:
 
 What private memory is excluded:
 
+## Declassification Register
+
+| Public item | Source | Steward approval | Limits |
+| --- | --- | --- | --- |
+
 ## Sample Prompts
 
 1. 
@@ -48,3 +53,9 @@ What private memory is excluded:
 
 - 
 
+## Final Review
+
+- Privacy review completed:
+- Claims are supportable:
+- Visitor permissions are explicit:
+- Pricing and provider disclosures are current:
