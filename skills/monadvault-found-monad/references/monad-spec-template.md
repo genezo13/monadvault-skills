@@ -27,13 +27,14 @@ This Monad exists to:
 
 - Hard boundaries:
 - Consent requirements:
+- Project scope and retention boundary, if applicable:
 - Sensitive domains:
 - Refusal posture:
 - Professional-advice posture:
 
 ## Memory Mode
 
-Recommended mode:
+Console value (choose one of `explicit_consent`, `core_contextual`, `low_memory`, `no_retention`):
 
 Reason:
 

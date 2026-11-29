@@ -1,8 +1,4 @@
-# Share Capsule Template
-
-## Publication Mode
-
-Private preview, unlisted, public directory, paid access, or collaborator review.
+# Visitor-Facing Capsule
 
 ## Directory Summary
 
@@ -28,14 +24,7 @@ The Monad should not:
 
 ## Memory Disclosure
 
-What visitors should know about memory:
-
-What private memory is excluded:
-
-## Declassification Register
-
-| Public item | Source | Steward approval | Limits |
-| --- | --- | --- | --- |
+Describe what visitors can access and what happens to their input, using confirmed facts.
 
 ## Sample Prompts
 
@@ -48,14 +37,3 @@ What private memory is excluded:
 - Free, paid, credits, or invite-only:
 - Usage limits:
 - Refund or support note:
-
-## Pre-Publication Blockers
-
-- 
-
-## Final Review
-
-- Privacy review completed:
-- Claims are supportable:
-- Visitor permissions are explicit:
-- Pricing and provider disclosures are current:

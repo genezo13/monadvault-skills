@@ -8,16 +8,16 @@ No MonadVault account is required to use the portable workflows. The skills prod
 
 ## Install
 
+Choose from all nine skills and select your agent interactively:
+
+```bash
+npx skills add genezo13/monadvault-skills
+```
+
 Preview the available skills:
 
 ```bash
 npx skills add genezo13/monadvault-skills --list
-```
-
-Install interactively and choose the skills and supported agents you want:
-
-```bash
-npx skills add genezo13/monadvault-skills
 ```
 
 Install the full collection globally for all supported agents:
@@ -41,6 +41,13 @@ git clone https://github.com/genezo13/monadvault-skills.git
 mkdir -p ~/.codex/skills
 cp -R monadvault-skills/skills/* ~/.codex/skills/
 ```
+
+## What's new in v1.1.0
+
+- **Share Capsule Builder** produces independently copyable visitor and Steward artifacts. Visitor copy uses approved material throughout, including example prompts. Source references, excluded items, approval evidence, and blockers go in the private review record.
+- **Found Monad** uses the four memory values selectable in the console. Temporary sessions use `no_retention`. Project scope and retention boundaries have their own place in the Spine, with guidance for revising earlier briefs.
+- **Capability Packager** starts with an empty scope list. It ties each additional permission to an operation, identifies all four blocked private-beta scopes, and distinguishes runtime validation from a standalone review.
+- **Cost Route Planner** compares a monetary cap with the maximum planned cost, including council members, synthesis, retries, and fees. It reports headroom or overage and identifies any missing input that prevents a budget verdict.
 
 ## Choose A Skill
 

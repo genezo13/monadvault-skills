@@ -37,7 +37,9 @@ What MonadVault runtime must do:
 
 ## Required Scopes
 
-| Scope | Reason | Risk |
+Default: `required_scopes: []`. Complete the table only when an operation needs Vault access.
+
+| Scope | Operation and selected data | Risk |
 | --- | --- | --- |
 
 ## Install Mode
@@ -82,5 +84,6 @@ Template-only or hosted invocation:
 ## Validation Result
 
 - Structural validator:
+- Private-beta runtime validation (passed, rejected with reason, pending, or inapplicable):
 - Package discovery:
 - Forward-test notes:

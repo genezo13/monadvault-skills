@@ -1,6 +1,6 @@
 ---
 name: monadvault-found-monad
-description: "Create, configure, refine, or audit a MonadVault Monad: its name, purpose, Soul, Spine, voice, boundaries, memory consent, model route, capabilities, and opening prompts. Use when a Steward mentions founding a Monad, designing a governed AI assistant, defining an AI persona with durable rules, choosing memory behavior, or turning a purpose into a copyable Monad specification."
+description: "Found or revise a MonadVault Monad. Turn a Steward's purpose into a copyable Soul, Spine, console memory mode, capability selection, model route, and opening prompts."
 ---
 
 # MonadVault Found Monad
@@ -24,9 +24,11 @@ This skill does not create accounts, write to a MonadVault database, publish a M
 2. Draft the Monad's Soul: purpose, voice, values, preferred interaction style, and useful first tasks.
 3. Draft the Monad's Spine: boundaries, refusal posture, privacy limits, professional-advice disclaimers, and memory consent rules.
 4. Choose a memory mode:
-   - `no_memory`: use for sensitive, temporary, or exploratory work.
+   - `no_retention` (No Retention): choose for a temporary session or a request to retain nothing.
    - `explicit_consent`: default for most Stewards; retain only clearly approved material.
-   - `project_memory`: use only when the Steward has named a durable project and retention boundary.
+   - `low_memory` (Low Memory): choose when the Steward wants minimal retention.
+   - `core_contextual` (Core + Contextual): choose when the Steward wants both core and contextual memory.
+   Record any named project, allowed material and retention boundary separately in the Spine. A project name alone grants no consent. When revising an older brief, translate `no_memory` to `no_retention` and resolve `project_memory` using the stated consent and retention preference.
 5. Recommend launch capabilities only when they add real function:
    - Codex Keeper for scrolls, protocols, and living knowledge structure.
    - Privacy Sentinel for boundary review, publication review, and memory-scope checks.

@@ -1,6 +1,6 @@
 ---
 name: monadvault-cost-route-planner
-description: "Choose a MonadVault model route and plan token budgets, spend limits, quota posture, retries, and escalation paths. Use when a Steward asks which model or route to use, wants the cheapest responsible option, compares thrifty versus balanced versus frontier versus council, estimates context or output size, prepares an expensive run, sets a cost cap, reduces provider exposure, or needs a transparent pre-invocation execution plan."
+description: "Choose a MonadVault model route, estimate token and monetary budgets, or check whether a council fits a spend cap including synthesis, retries, and fees."
 ---
 
 # MonadVault Cost Route Planner
@@ -37,7 +37,7 @@ Use this skill to help a Steward pick the smallest route that can responsibly do
    - retry policy
    - privacy exclusions
    - when to ask for human confirmation
-5. If exact pricing matters, require current price data from MonadVault, the provider, or an approved pricing source.
+5. For a monetary cap, calculate the maximum planned spend using the [budget worksheet](references/route-budget-template.md). Include every member, synthesis, allowed retries and escalation, with applicable provider and platform fees. Report the cap, maximum, headroom or overage, and a verdict of `fits`, `over cap`, or `undetermined`. For missing rates, fee terms or token bounds, name the missing inputs. Treat a user-supplied rate card as a stated assumption. A planning estimate does not enforce a billing limit.
 
 ## Output Contract
 

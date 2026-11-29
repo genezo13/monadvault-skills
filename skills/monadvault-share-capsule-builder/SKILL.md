@@ -1,6 +1,6 @@
 ---
 name: monadvault-share-capsule-builder
-description: "Draft, revise, or review a public, unlisted, invite-only, or paid MonadVault Share Capsule. Use when a Steward asks to share or publish a Monad, write a Monad Directory listing, prepare public instructions, define visitor boundaries or engagement terms, disclose memory behavior, list visible capabilities, create sample prompts, describe access or pricing, or separate a public Monad surface from private Vault Memory."
+description: "Draft a MonadVault Share Capsule, directory listing, or visitor terms. Produce visitor-facing copy and a separate Steward-only record for approvals and publication blockers."
 ---
 
 # MonadVault Share Capsule Builder
@@ -28,25 +28,15 @@ Use this skill to prepare the public version of a Monad. A Share Capsule is not 
    - memory policy
    - sample prompts
    - access and pricing language
-4. Run a privacy check mentally; recommend Privacy Sentinel for anything sensitive or ambiguous.
+4. Check every visitor-facing field, including sample prompts, against the approved public material. Omit any item with unclear approval and record the question privately.
 5. Remove claims that imply professional authority, guaranteed outcomes, hidden memory access, or private training.
-6. Produce a capsule draft and a review checklist.
+6. Deliver two independently copyable artifacts. In chat, put each in its own labeled block. When writing files, use separate destinations.
 
 ## Output Contract
 
-Return:
+**Visitor-facing capsule.** Use the [public draft template](references/share-capsule-template.md). Describe only approved visitor access and observable memory behavior. Keep private source titles, locators, exclusions, approvals, and unresolved blockers out of every public field.
 
-- `Publication mode`
-- `Directory summary`
-- `Public instructions`
-- `Visitor boundaries`
-- `Visible capabilities`
-- `Memory disclosure`
-- `Sample prompts`
-- `Access terms`
-- `Pre-publication blockers`
-
-Use [share-capsule-template.md](references/share-capsule-template.md) for a copyable draft.
+**Steward-only review record.** Use the [private review template](references/steward-review.md). Track the intended publication mode, decisions and unresolved blockers here. Distinguish a draft awaiting approval from one ready to publish.
 
 ## Guardrails
 

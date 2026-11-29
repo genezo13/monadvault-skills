@@ -1,6 +1,6 @@
 ---
 name: monadvault-capability-packager
-description: "Create, audit, improve, or package repeated Steward workflows as focused MonadVault capabilities or Codex Skills. Use when a Steward asks to create a skill, convert a workflow into a capability, improve SKILL.md instructions or discoverability, write trigger descriptions, reduce overlap between skills, choose references/scripts/assets, define required scopes or install mode, add safety metadata and test prompts, or decide whether behavior belongs in a portable Skill or the MonadVault runtime."
+description: "Package a Steward workflow as a MonadVault capability or Codex Skill. Define triggers, output, install mode, and minimum permissions, or review a package against private-beta scope rules."
 ---
 
 # MonadVault Capability Packager
@@ -48,11 +48,11 @@ Keep in MonadVault runtime when the workflow requires:
    - `scripts/` only for deterministic utilities.
    - `assets/` only for reusable output files.
 5. Map required scopes conservatively:
-   - prefer `memory:read_selected`
-   - avoid broad memory or publication scopes
-   - block `billing:write`, `vault:export`, `publication:publish`, and other high-risk scopes unless runtime governance exists
+   - Start with `required_scopes: []`. Tasks operating on pasted text or supplied files need no Vault permission.
+   - For each added scope, identify the specific operation and data it needs. Use `memory:read_selected` only for reading Steward-selected Vault entries with explicit permission.
+   - The private beta rejects `billing:write`, `vault:export`, `publication:publish`, and `lattice:submit` for both install modes. When a task requires one, flag it as unsupported in the beta.
 6. Add review gates for privacy, publication, provider exposure, and monetization.
-7. Validate that the skill works without hidden runtime privileges.
+7. For runtime-targeted packages, check the proposed package with MonadVault's `SkillPackage.validate_for_private_beta()` when the runtime is available. For standalone reviews, apply the documented rules and mark runtime validation as pending. A passing check creates no grant.
 
 ## Output Contract
 
