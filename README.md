@@ -140,3 +140,7 @@ npx skills add . --list
 ```
 
 When changing a skill, keep the frontmatter description specific enough to answer both questions: what does this skill do, and what would a user naturally ask when they need it?
+
+## License
+
+Licensed under Creative Commons Attribution 4.0 International (`CC-BY-4.0`). See `LICENSE`. You may share and adapt these skills, including commercially, as long as you credit Alberto Farinez and MonadVault and indicate if changes were made.
