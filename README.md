@@ -2,13 +2,13 @@
 
 Privacy-first Agent Skills for governed AI identity, consent-aware memory, knowledge stewardship, safe publishing, symbolic research, model councils, and transparent route planning.
 
-This repository packages the MonadVault launch Capabilities and portable Steward workflows as focused `SKILL.md` skills. They are optimized for OpenAI Codex and installable through the Skills CLI used by compatible coding agents.
+This repository packages the MonadVault launch Capabilities and portable Steward workflows in the Agent Skills (`SKILL.md`) format for any compatible AI agent harness.
 
 No MonadVault account is required to use the portable workflows. The skills produce plans, reviews, structured knowledge, and copyable specifications; they do not impersonate the hosted MonadVault runtime.
 
 ## Install
 
-Choose from all nine skills and select your agent interactively:
+Install with the Skills CLI:
 
 ```bash
 npx skills add genezo13/monadvault-skills
@@ -34,12 +34,12 @@ npx skills add genezo13/monadvault-skills -g -s monadvault-privacy-sentinel
 
 Start a new agent thread after installation so the updated skill metadata is loaded.
 
-### Manual Codex Install
+### Manual Install
+
+Clone the repository, then copy the desired skill folders from `monadvault-skills/skills/` into your harness's skills directory. Follow your harness's documentation for discovery and activation.
 
 ```bash
 git clone https://github.com/genezo13/monadvault-skills.git
-mkdir -p ~/.codex/skills
-cp -R monadvault-skills/skills/* ~/.codex/skills/
 ```
 
 ## What's new in v1.1.0
@@ -65,7 +65,7 @@ cp -R monadvault-skills/skills/* ~/.codex/skills/
 
 ## Use
 
-Invoke a skill explicitly with its `$skill-name`:
+Use your harness's skill invocation syntax. In harnesses that support `$skill-name`, you can use prompts like these:
 
 ```text
 Use $monadvault-found-monad to turn this purpose into a complete governed Monad specification.
